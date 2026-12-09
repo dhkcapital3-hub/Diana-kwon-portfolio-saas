@@ -1,2 +1,2 @@
 # Diana-kwon-portfolio-saas
-Interactive finance dashboards and decision tools by Diana Kwon, CPA, MBA.
+Interactive finance dashboards and decision tools by Diana Kwon
